@@ -1,0 +1,12 @@
+audio/
+refs/
+clips_v2/
+slides/
+*.mp4
+*.wav
+*.png
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
